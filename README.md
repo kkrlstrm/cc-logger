@@ -248,7 +248,7 @@ terms, open an issue to discuss.
 
 Part of a portfolio of **governed, AI-native GTM systems** — reference implementations and reusable patterns extracted from a private production stack. In that system this is the flight recorder for Claude Code agent runs.
 
-**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)**
+**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)** · Built by [Kai Karlstrom](https://kaikarlstrom.com)
 
 Works with:
 - [agent-guard](https://github.com/kkrlstrm/agent-guard) — the control surface that acts on what this observes
